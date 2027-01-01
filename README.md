@@ -67,4 +67,4 @@ serial-number = < device serial number >
 ## License
 [MIT license](./LICENSE)
 
-Copyright (c) 2026 mrsuw mrsuw@icloud.com
+Copyright (c) 2026-2027 mrsuw mrsuw@icloud.com
